@@ -1,0 +1,44 @@
+body{
+    background-image: url(img/background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.header{
+    text-align: center;
+    margin: auto;
+    margin-bottom: 100px;
+    margin-top: 50px;
+    background-color: red;
+    border: black solid 3px;
+}
+.caixa {
+    height: 500px;
+    width: 500px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0 auto;
+    border: aliceblue solid 3px;
+    text-align: center;
+}
+.caixap{
+    height: 70px;
+    width: 500px;
+    border: rgb(0, 0, 0) solid 3px;
+    margin: 50px auto;
+    background-color: aliceblue;
+    font-family: pixelate;
+    text-align: center;
+}
+.caixap :hover{
+    border: aliceblue solid 3px;
+    background-color: black;
+    color: aliceblue;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+@font-face {
+    font-family: "pixelate";
+    src: url(fonts/Pixelate-Regular.ttf);
+}
